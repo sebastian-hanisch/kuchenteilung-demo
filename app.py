@@ -212,7 +212,7 @@ st.markdown(
 | **Jedes Team kennt und nennt seine Bewertung ehrlich** | Die Protokolle belohnen Ehrlichkeit nicht von selbst: wer die anderen kennt, kann beim Schneiden und Kürzen taktieren. | `taktisch-waehlen-demo` |
 | **Bewertungen sind stückweise konstant und addieren sich** | Innerhalb einer Stunde ist jede Minute gleich viel wert; wer zusammenhängende Blöcke braucht (ein Spiel dauert 90 Minuten), hat keine additive Bewertung. | diese Demo (Zersplitterung) |
 | **Zeit ist beliebig teilbar** | Reale Zeitfenster haben Mindestlängen und Wechselzeiten; die Demo zählt nur die Blöcke. | – |
-| **Selfridge–Conway ist hier das Protokoll für genau drei Teams** | Für beliebig viele Teams gibt es neidfreie Protokolle (Aziz und Mackenzie, aus dem Gedächtnis) mit einer riesigen Zahl von Schritten; die Demo zeigt sie nicht. | – |
+| **Selfridge–Conway ist hier das Protokoll für genau drei Teams** | Für beliebig viele Teams haben Aziz und Mackenzie ein neidfreies Protokoll mit beschränkter Zahl von Abfragen angegeben (bewiesene Obergrenze: ein sechsfacher Potenzturm in n); die Demo zeigt es nicht. | – |
 | **Das bewegliche Messer ist nur proportional** | Ab drei Teams ist das Ergebnis fast nie neidfrei, weil das erste Team, das ruft, die übrigen Stücke zusammen mit (n−1)/n bewertet (bei drei Teams 2/3) und meist eines davon höher als 1/n (Befund der Reihen). | diese Demo |
 | **Die Referenzen sind Rechnungen, keine Protokolle** | Die höchste Wohlfahrt und die beste neidfreie Verteilung setzen voraus, dass jemand alle Bewertungen kennt und rechnet. | – |
 | **Modell, kein Befund über Hallenplanung** | Die Zahlen sagen, was die Rechnung für erzeugte oder eingegebene Bewertungen liefert, nicht, wie Vereine tatsächlich teilen sollten. | – |
@@ -251,7 +251,7 @@ Die höchste Wohlfahrt ist $\sum_j \max_i v_{ij}$ (jede Stunde an das Team mit d
 
 **Geteilt und gewählt:** Team 1 wählt $x$ mit $V_1([0,x]) = 1/2$. **Bewegliches Messer:** Team $i$ ruft beim kleinsten $x$ mit $V_i([a, x]) = 1/n$. Beide Schnittpunkte liegen in einer Stunde mit Dichte $> 0$ und lösen eine lineare Gleichung (exakt).
 
-**Literatur** (aus dem Gedächtnis, nicht im Original geprüft): Steinhaus (1948) zur Proportionalität, Dubins und Spanier (1961) zum beweglichen Messer, Selfridge und Conway (um 1960) zur Neidfreiheit bei drei Personen, Aziz und Mackenzie (FOCS 2016) zum neidfreien Protokoll für beliebig viele Personen, Caragiannis u. a. (2012) zum Preis der Fairness.
+**Literatur:** bewegliches Messer (Dubins–Spanier) und Selfridge–Conway (1960) nach A. Procaccia, Harvard CS 1360, Vorlesung 10 (2026); H. Aziz und S. Mackenzie, *A discrete and bounded envy-free cake cutting protocol for any number of agents*, arXiv 1604.03655; I. Caragiannis u. a., *The efficiency of fair division*, Theory of Computing Systems 50 (4), 2012.
         """
     )
 

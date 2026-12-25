@@ -47,10 +47,10 @@ Die Protokolle sind **exakt gerechnet**; die Wohlfahrtsverhältnisse stammen aus
 - **Ehrliche Bewertungen.** Jedes Team nennt seine wahre Bewertung; wer die anderen kennt, kann taktieren (das ist ein eigenes Thema, siehe `taktisch-waehlen-demo`).
 - **Stückweise konstant und additiv.** Wer zusammenhängende Blöcke braucht (ein Spiel dauert 90 Minuten), hat keine additive Bewertung; die Demo zählt nur die Blöcke.
 - **Erzeugte Vorlieben.** Die Befunde gelten für die drei Erzeuger (unabhängige Gewichte 0 bis 9, ähnliche Grundform mit Rauschen, eigene Blöcke); echte Vorlieben können mehr Neid-Kosten haben. Der **schlechteste Fall** der Reihe (9,2 %) ist der schlechteste in 200 Instanzen je Zeile, keine Schranke.
-- **Selfridge–Conway gilt nur für drei Teams.** Neidfreie Protokolle für beliebig viele Teams gibt es (Aziz und Mackenzie, aus dem Gedächtnis), sie brauchen eine riesige Zahl von Schritten und sind hier nicht umgesetzt; für vier bis sechs Teams zeigt die Demo nur das Messer (proportional) und die Referenzen aus den linearen Programmen.
+- **Selfridge–Conway gilt nur für drei Teams.** Für beliebig viele Teams haben Aziz und Mackenzie ein diskretes neidfreies Protokoll mit beschränkter Zahl von Abfragen angegeben; die bewiesene Obergrenze ist ein sechsfacher Potenzturm n^n^n^n^n^n. Es ist hier nicht umgesetzt; für vier bis sechs Teams zeigt die Demo nur das Messer (proportional) und die Referenzen aus den linearen Programmen.
 - **Die Referenzen sind Rechnungen, keine Protokolle.** Sie setzen voraus, dass jemand alle Bewertungen kennt. Die LP-Ergebnisse sind numerisch (HiGHS) mit Toleranz 10⁻⁷; bei mehreren gleich guten Verteilungen kann die gezeigte Zeitaufteilung je Plattform verschieden sein (die Wohlfahrt nicht).
 - **Gleichstände.** Kleinere Teamnummer; Geteilt und gewählt: bei gleicher Bewertung beider Seiten nimmt Team 2 die linke.
-- **Literatur** (aus dem Gedächtnis, nicht im Original geprüft): Steinhaus (1948); Dubins und Spanier (1961); Selfridge und Conway (um 1960); Aziz und Mackenzie (FOCS 2016); Caragiannis u. a. zum Preis der Fairness.
+- **Literatur.** Bewegliches Messer (Dubins–Spanier) und Selfridge–Conway (1960) nach A. Procaccia, Harvard CS 1360, Vorlesung 10 (Mitschrift R. Acharya und J. de Raaij, 2026); H. Aziz und S. Mackenzie, *A discrete and bounded envy-free cake cutting protocol for any number of agents*, arXiv 1604.03655; I. Caragiannis, C. Kaklamanis, P. Kanellopoulos und M. Kyropoulou, *The efficiency of fair division*, Theory of Computing Systems 50 (4), 2012. Dort ist der Preis der Neidfreiheit das Verhältnis der höchsten zur besten neidfreien Wohlfahrt, begrenzt für den schlimmsten Fall; hier ist es 1 minus der Kehrwert, gemittelt über Zufallsinstanzen.
 
 ## Befunde und Korrekturen gegenüber dem Plan
 
@@ -90,8 +90,8 @@ Die Protokolle sind **exakt gerechnet**; die Wohlfahrtsverhältnisse stammen aus
 
 ## Bewusst nicht umgesetzt
 
-- **Neidfreie Protokolle für beliebig viele Teams** (Aziz und Mackenzie): eine riesige Zahl von Schritten, kein lehrreiches Bild; die Referenz aus dem LP zeigt, was neidfrei möglich wäre.
-- **Zusammenhängende Stücke erzwingen** (jedes Team genau ein Block): ein anderes Problem, das Neidfreiheit nicht immer erlaubt.
+- **Neidfreie Protokolle für beliebig viele Teams** (Aziz und Mackenzie): die bewiesene Obergrenze der Abfragen ist ein sechsfacher Potenzturm; die Referenz aus dem LP zeigt, was neidfrei möglich wäre.
+- **Zusammenhängende Stücke erzwingen** (jedes Team genau ein Block): ein anderes Problem. Eine neidfreie Verteilung mit n − 1 Schnitten existiert zwar (Su 1999, zitiert bei Aziz und Mackenzie), ab drei Teams gibt es aber kein endliches Protokoll, das zusammenhängende neidfreie Stücke liefert (Stromquist 2008, ebenda zitiert).
 - **Taktisches Verhalten, Schätzfehler der Bewertungen, verschieden große Ansprüche** der Teams (gewichtete Anteile): jeweils ein eigenes Thema.
 - **Mehrere Tage oder Räume:** die Halle ist ein einziger Tag mit zwölf Stunden.
 
